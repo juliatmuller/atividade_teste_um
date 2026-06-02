@@ -1,0 +1,18 @@
+nav{
+    display: flex;
+    background-color: rgb(31, 31, 189);
+    color: azure;
+    /* mudou a cor da letra e fundo */
+    justify-content: center;
+    align-items: center;
+    /* alinhou os itens no meio da tela  */
+}
+body{
+    margin: 0;
+    /* colocou margin */
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* ]mudou a fonte */
+}
+
+/* criado as coisas para ficar bonito a tela  */
